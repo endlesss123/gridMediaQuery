@@ -1,0 +1,148 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color:rgb(255, 255, 250);
+    color:black;
+}
+
+h1,h2,h3{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+p{
+  font-size: larger;
+  font-weight: bold;
+}
+
+ul{
+    font-weight: bold;
+}
+
+ol{
+    font-weight: bold;
+}
+/* Header & Navigation */
+header{
+    background-color: rgb(222, 41, 41);
+    color:black;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    flex-wrap: wrap;
+}
+
+nav a{
+    color:black;
+    font-weight: bold;
+}
+
+footer{
+    background-color: rgb(222, 41, 41);
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Form Container */
+.form-container{
+    max-width: 100%;
+    margin: 20px 0;
+    padding:15px;
+    background-color:lightgrey;
+    border: 2px;
+    border-radius:5px;
+}
+
+.survey-frame{
+    width:100%;
+    height: 600px;
+    border: none;
+    min-width: 320px;
+    display: block;
+}
+/* index.html grid */
+.grid1 {
+    display: grid;
+    align-items:start;
+    width: 100%;
+    grid-template-rows: auto auto auto; 
+    grid-template-columns: 1fr 1.5fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    background-color: rgb(255, 255, 250);
+    grid-template-areas:
+        "about bau  bau"
+        "about case case"
+        "fan   fan  fan";
+}
+
+#a { grid-area: about; }
+#b { grid-area: bau; }
+#f { grid-area: fan; }
+#c { grid-area: case; }
+
+
+/* characters.html grid */
+.grid2{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    font-size: larger;
+    gap: 20px;
+    padding: 20px;
+}
+.grid2 table{
+    grid-column: 1 / span 2;
+    width:100%;
+    border-collapse: separate;
+    border-radius: 10px;
+    border: 3px;
+    overflow: hidden;
+    margin-bottom:0;
+    font-size: larger
+  
+}
+
+.grid2 th, .grid2 td{
+    border: 3px solid;
+    padding:10px;
+    text-align: left;
+}
+
+/* episodes.html grid */
+.grid3{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.grid3 div:last-child{
+    grid-column: 1/ span 2;
+}
+
+
+/* Media Queries */
+@media screen and (max-width: 800px){
+    .grid1{
+        grid-template-columns: 1fr;
+        grid-template-areas:
+        "about"
+        "bau"
+        "case"
+        "fan";
+    }
+    .grid2{
+        grid-template-columns: 1fr;
+    }
+    .grid2 table{
+        grid-column: 1;
+    }
+    .grid3{
+        grid-template-columns: 1fr;
+    }
+    .grid3 div:last-child{
+        grid-column: 1;
+    }
+}
